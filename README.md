@@ -146,6 +146,10 @@ Will support both X11 and Wayland compositors through conditional compilation.
 
 ## Changelog
 
+### v0.1.25
+- Added Top Two Thirds and Bottom Two Thirds snap positions (`Ctrl+Alt+T` / `Ctrl+Alt+B`)
+- Security: updated cookie to 0.18.4 (RUSTSEC-2026-0594), serde_json to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650, RUSTSEC-2026-0659) and url to 2.5.9 (RUSTSEC-2026-0592), and replaced yanked serde 1.0.229 and pin-project-lite 0.2.17
+
 ### v0.1.24
 - Fixed keyboard shortcuts firing twice (on key press and again on release) — moving a window to the next or previous display sent it back to the original monitor on Windows and caused a brief flash on macOS (#3)
 
