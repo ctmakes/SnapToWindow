@@ -31,6 +31,8 @@ Built with **Tauri**, **Rust**, and **TypeScript** for native performance and a 
 | Right Third | `Ctrl + Alt + G` | `⌃ + ⌥ + G` |
 | Left Two Thirds | `Ctrl + Alt + E` | `⌃ + ⌥ + E` |
 | Right Two Thirds | `Ctrl + Alt + R` | `⌃ + ⌥ + R` |
+| Top Two Thirds | `Ctrl + Alt + T` | `⌃ + ⌥ + T` |
+| Bottom Two Thirds | `Ctrl + Alt + B` | `⌃ + ⌥ + B` |
 | Center | `Ctrl + Alt + C` | `⌃ + ⌥ + C` |
 | Maximize | `Ctrl + Alt + Enter` | `⌃ + ⌥ + Enter` |
 | Next Display | `Ctrl + Alt + ]` | `⌃ + ⌥ + ]` |

@@ -81,6 +81,8 @@ pub enum SnapPosition {
     RightThird,
     LeftTwoThirds,
     RightTwoThirds,
+    TopTwoThirds,
+    BottomTwoThirds,
 }
 
 impl SnapPosition {
@@ -122,6 +124,8 @@ impl SnapPosition {
             SnapPosition::RightThird => Rect::new(x + (w * 2 / 3) as i32, y, w / 3, h),
             SnapPosition::LeftTwoThirds => Rect::new(x, y, w * 2 / 3, h),
             SnapPosition::RightTwoThirds => Rect::new(x + (w / 3) as i32, y, w * 2 / 3, h),
+            SnapPosition::TopTwoThirds => Rect::new(x, y, w, h * 2 / 3),
+            SnapPosition::BottomTwoThirds => Rect::new(x, y + (h / 3) as i32, w, h * 2 / 3),
         }
     }
 }

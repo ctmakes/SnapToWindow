@@ -42,6 +42,8 @@ type SnapPosition =
   | "right_third"
   | "left_two_thirds"
   | "right_two_thirds"
+  | "top_two_thirds"
+  | "bottom_two_thirds"
   | "next_display"
   | "previous_display";
 
@@ -97,6 +99,10 @@ function SnapPreview({ position }: { position: SnapPosition }) {
         return `${base} left-0 top-0 w-2/3 h-full`;
       case "right_two_thirds":
         return `${base} right-0 top-0 w-2/3 h-full`;
+      case "top_two_thirds":
+        return `${base} left-0 top-0 w-full h-2/3`;
+      case "bottom_two_thirds":
+        return `${base} left-0 bottom-0 w-full h-2/3`;
       default:
         return base;
     }
@@ -161,6 +167,8 @@ const thirds: ShortcutItem[] = [
   { name: "Right Third", shortcut: "⌃⌥G", action: "right_third" },
   { name: "Left ⅔", shortcut: "⌃⌥E", action: "left_two_thirds" },
   { name: "Right ⅔", shortcut: "⌃⌥R", action: "right_two_thirds" },
+  { name: "Top ⅔", shortcut: "⌃⌥T", action: "top_two_thirds" },
+  { name: "Bottom ⅔", shortcut: "⌃⌥B", action: "bottom_two_thirds" },
 ];
 
 function useUpdater() {

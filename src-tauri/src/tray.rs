@@ -215,6 +215,20 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
         accessibility_enabled,
         Some("ctrl+alt+r"),
     )?;
+    let top_two_thirds = MenuItem::with_id(
+        app,
+        "top_two_thirds",
+        "Top Two Thirds",
+        accessibility_enabled,
+        Some("ctrl+alt+t"),
+    )?;
+    let bottom_two_thirds = MenuItem::with_id(
+        app,
+        "bottom_two_thirds",
+        "Bottom Two Thirds",
+        accessibility_enabled,
+        Some("ctrl+alt+b"),
+    )?;
 
     // Other actions
     let maximize = MenuItem::with_id(
@@ -287,6 +301,8 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
                 &right_third,
                 &left_two_thirds,
                 &right_two_thirds,
+                &top_two_thirds,
+                &bottom_two_thirds,
                 &sep3,
                 // Other
                 &maximize,
@@ -323,6 +339,8 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
                 &right_third,
                 &left_two_thirds,
                 &right_two_thirds,
+                &top_two_thirds,
+                &bottom_two_thirds,
                 &sep3,
                 // Other
                 &maximize,
@@ -366,6 +384,8 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
                 &right_third,
                 &left_two_thirds,
                 &right_two_thirds,
+                &top_two_thirds,
+                &bottom_two_thirds,
                 &sep3,
                 // Other (disabled)
                 &maximize,
@@ -405,6 +425,8 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
                 &right_third,
                 &left_two_thirds,
                 &right_two_thirds,
+                &top_two_thirds,
+                &bottom_two_thirds,
                 &sep3,
                 // Other (disabled)
                 &maximize,
@@ -479,6 +501,8 @@ pub fn setup_tray(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
                 "right_third" => Some(SnapPosition::RightThird),
                 "left_two_thirds" => Some(SnapPosition::LeftTwoThirds),
                 "right_two_thirds" => Some(SnapPosition::RightTwoThirds),
+                "top_two_thirds" => Some(SnapPosition::TopTwoThirds),
+                "bottom_two_thirds" => Some(SnapPosition::BottomTwoThirds),
                 // Other
                 "maximize" => Some(SnapPosition::Maximize),
                 "center" => Some(SnapPosition::Center),
