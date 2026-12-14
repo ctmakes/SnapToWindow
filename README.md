@@ -29,6 +29,8 @@ Built with **Tauri**, **Rust**, and **TypeScript** for native performance and a 
 | Left Third | `Ctrl + Alt + D` | `⌃ + ⌥ + D` |
 | Center Third | `Ctrl + Alt + F` | `⌃ + ⌥ + F` |
 | Right Third | `Ctrl + Alt + G` | `⌃ + ⌥ + G` |
+| Top Third | `Ctrl + Alt + Y` | `⌃ + ⌥ + Y` |
+| Bottom Third | `Ctrl + Alt + N` | `⌃ + ⌥ + N` |
 | Left Two Thirds | `Ctrl + Alt + E` | `⌃ + ⌥ + E` |
 | Right Two Thirds | `Ctrl + Alt + R` | `⌃ + ⌥ + R` |
 | Top Two Thirds | `Ctrl + Alt + T` | `⌃ + ⌥ + T` |

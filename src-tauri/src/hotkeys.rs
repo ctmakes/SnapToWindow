@@ -19,6 +19,8 @@ pub fn register_hotkeys(app: &AppHandle) -> Result<(), Box<dyn std::error::Error
         (&shortcuts.left_third, SnapPosition::LeftThird),
         (&shortcuts.center_third, SnapPosition::CenterThird),
         (&shortcuts.right_third, SnapPosition::RightThird),
+        (&shortcuts.top_third, SnapPosition::TopThird),
+        (&shortcuts.bottom_third, SnapPosition::BottomThird),
         (&shortcuts.left_two_thirds, SnapPosition::LeftTwoThirds),
         (&shortcuts.right_two_thirds, SnapPosition::RightTwoThirds),
         (&shortcuts.top_two_thirds, SnapPosition::TopTwoThirds),
